@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Mặt Trời - Khám Phá Vũ Trụ</title>
+    <style>
+        :root {
+            --space-bg: #0b0d17;
+            --sun-color: #ffcc00;
+            --text-light: #e0e0e0;
+            --accent: #4fc3f7;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--space-bg);
+            color: var(--text-light);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1464802686167-b939a67e06a1?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 3px solid var(--sun-color);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--sun-color);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .planet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .planet-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .planet-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--accent);
+        }
+
+        .planet-card h3 {
+            color: var(--accent);
+            border-bottom: 1px solid var(--accent);
+            padding-bottom: 5px;
+        }
+
+        .btn-detail {
+            margin-top: auto;
+            display: inline-block;
+            background-color: transparent;
+            color: var(--sun-color);
+            border: 1px solid var(--sun-color);
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .btn-detail:hover {
+            background-color: var(--sun-color);
+            color: black;
+        }
+
+        footer {
+            background-color: #05070a;
+            padding: 40px 20px;
+            margin-top: 50px;
+            border-top: 1px solid #333;
+            text-align: center;
+        }
+
+        .info-box {
+            display: inline-block;
+            text-align: left;
+            border-left: 3px solid var(--sun-color);
+            padding-left: 20px;
+        }
+
+        .info-box p {
+            margin: 5px 0;
+            font-size: 0.9rem;
+        }
+
+        .highlight {
+            color: var(--sun-color);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>HỆ MẶT TRỜI</h1>
+        <p>Khám phá 8 hành tinh quay quanh ngôi sao trung tâm của chúng ta</p>
+    </header>
+
+    <div class="container">
+        <section class="planet-grid">
+            <div class="planet-card">
+                <h3>1. Sao Thủy</h3>
+                <p>Hành tinh nhỏ nhất và gần Mặt Trời nhất.</p>
+                <a href="https://docs.google.com/document/d/1r1yAG022SHrxae2ZuZdFAZOZr-248TgRCXVMncVSshI/edit#heading=h.mercury" class="btn-detail" target="_blank">Xem chi tiết</a>
+            </div>
+            <div class="planet-card">
+                <h3>2. Sao Kim</h3>
+                <p>Hành tinh nóng nhất do hiệu ứng nhà kính mạnh mẽ.</p>
+                <a href="https://docs.google.com/document/d/1r1yAG022SHrxae2ZuZdFAZOZr-248TgRCXVMncVSshI/edit#heading=h.venus" class="btn-detail" target="_blank">Xem chi tiết</a>
+            </div>
+            <div class="planet-card">
+                <h3>3. Trái Đất</h3>
+                <p>Hành tinh duy nhất được biết đến là có sự sống.</p>
+                <a href="https://docs.google.com/document/d/1r1yAG022SHrxae2ZuZdFAZOZr-248TgRCXVMncVSshI/edit#heading=h.earth" class="btn-detail" target="_blank">Xem chi tiết</a>
+            </div>
+            <div class="planet-card">
+                <h3>4. Sao Hỏa</h3>
+                <p>Hành tinh Đỏ với những ngọn núi lửa khổng lồ.</p>
+                <a href="https://docs.google.com/document/d/1r1yAG022SHrxae2ZuZdFAZOZr-248TgRCXVMncVSshI/edit#heading=h.mars" class="btn-detail" target="_blank">Xem chi tiết</a>
+            </div>
+            <div class="planet-card">
+                <h3>5. Sao Mộc</h3>
+                <p>Hành tinh khí lớn nhất trong Hệ Mặt Trời.</p>
+                <a href="https://docs.google.com/document/d/1r1yAG022SHrxae2ZuZdFAZOZr-248TgRCXVMncVSshI/edit#heading=h.jupiter" class="btn-detail" target="_blank">Xem chi tiết</a>
+            </div>
+            <div class="planet-card">
+                <h3>6. Sao Thổ</h3>
+                <p>Nổi tiếng với hệ thống vành đai lộng lẫy.</p>
+                <a href="https://docs.google.com/document/d/1r1yAG022SHrxae2ZuZdFAZOZr-248TgRCXVMncVSshI/edit#heading=h.saturn" class="btn-detail" target="_blank">Xem chi tiết</a>
+            </div>
+            <div class="planet-card">
+                <h3>7. Sao Thiên Vương</h3>
+                <p>Một hành tinh băng khổng lồ có trục tự quay nghiêng.</p>
+                <a href="https://docs.google.com/document/d/1r1yAG022SHrxae2ZuZdFAZOZr-248TgRCXVMncVSshI/edit#heading=h.uranus" class="btn-detail" target="_blank">Xem chi tiết</a>
+            </div>
+            <div class="planet-card">
+                <h3>8. Sao Hải Vương</h3>
+                <p>Hành tinh xanh thẳm với những cơn gió mạnh nhất.</p>
+                <a href="https://docs.google.com/document/d/1r1yAG022SHrxae2ZuZdFAZOZr-248TgRCXVMncVSshI/edit#heading=h.neptune" class="btn-detail" target="_blank">Xem chi tiết</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="info-box">
+            <p><span class="highlight">Người tạo:</span> Nguyễn Thành Long</p>
+            <p><span class="highlight">Đơn vị:</span> Trường THPT Bỉm Sơn</p>
+            <p><span class="highlight">Liên hệ:</span> <a href="mailto:thanhlong06022008zz@gmail.com" style="color: white;">thanhlong06022008zz@gmail.com</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
